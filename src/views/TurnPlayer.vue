@@ -69,7 +69,7 @@ export default defineComponent({
       return `/turn/${this.turn-1}/bot`
     },
     additionalResourceTrackBenefit() : CardAction|undefined {
-      return getResourceTrackBenefit(this.navigationState.botResources.resourceTrack, toNumber(this.botSilver),
+      return getResourceTrackBenefit(this.navigationState.botResources.resourceTrack, toNumber(this.botSilver) + this.caliphActionsSilverBonus,
           this.navigationState.botResources.resourceTrackBenefitsClaimed)
     },
     caliphActionsSilverBonus() : number {
