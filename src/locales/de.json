@@ -1,0 +1,208 @@
+{
+  "gameTitle": "Gelehrte des Südtigris",
+  "home": {
+    "title": "Gelehrte des Südtigris Solo Helper",
+    "play1": "Spiele <a href='https://boardgamegeek.com/boardgame/367041/scholars-of-the-south-tigris' target='_blank' rel='noopener'><b>Gelehrte des Südtigris</b></a> solo gegen einen künstlichen Gegner.",
+    "play2": "Diese Applikation ersetzt die Plankarten, verwaltet den Großteil des Solotableaus des Gegners und führt dich durch das Spiel und das Solo-Regelwerk. Alle Schwierigkeitsgrade werden unterstützt.",
+    "play3": "Du kannst auch mit der Erweiterung <a href='https://boardgamegeek.com/boardgameexpansion/427131/scholars-of-the-south-tigris-body-of-books' target='_blank' rel='noopener'>Bestand an Büchern</a> spielen.",
+    "feedback": "Diskussion und Feedback:"
+  },
+  "setup": {
+    "title": "Konfiguration",
+    "difficultyLevel": {
+      "title": "Schwierigkeitsgrad",
+      "easy": "Leicht",
+      "hard": "Schwer"
+    },
+    "expansions": {
+      "title": "Erweiterungen",
+      "body-of-books": "Bestand an Büchern"
+    }
+  },
+  "setupBot": {
+    "title": "Spielaufbau Gegner",
+    "instructions": {
+      "intro": "Baue das Spiel für 2 Personen auf, mit folgenden Änderungen für den Gegner:",
+      "soloBoard": "Gib deinem Gegner das Solotableau anstelle eines Spielertableaus. Dort werden seine übersetzten Schriftrollenkarten nach Sprache sortiert gesammelt.",
+      "influenceOrangeGuild": "Lege <b>{count} Einfluss in die orange Gilde</b>.",
+      "influencePurpleGuildScrollCard": "Lege <b>{count} Einfluss auf die Schriftrollenkarte in der violetten Gilde</b>.",
+      "influenceScrollCardNeutralMarker": "Lege <b>{count} Einfluss auf die Schriftrollenkarte neben dem neutralen Marker</b>.",
+      "goldOnLeftMostTranslatorCount": "Lege <b>1 Gold auf den äußeren linken neutralen Übersetzer</b>. | Lege <b>je 1 Gold auf die 2 äußeren linken neutralen Übersetzer</b>.",
+      "startingScrollCard": "Er beginnt mit einer zufälligen <b>Schriftrollenkarte ({language})</b> aus dem Reservestapel. Lege sie verdeckt oberhalb der entsprechenden Sprache an den oberen Rand des Solotableaus, ohne weiteren Effekt.",
+      "researchMarkers": "Lege seine Forschungsmarker nicht auf das Spielbrett, sondern neben dem Solotableau bereit.",
+      "researchMarkersBodyOfBooks": "Lege 6 Forschungsmarker deines Gegners auf die Spielbrett-Erweiterung. Lege jeden Forschungsmarker direkt unter eine andere Seitenkarte.",
+      "xpFirstCaliphSpace": "Lege nur 1 EP auf das erste Kalifkartenfeld.",
+      "firstPlayerMarker": "Nimm dir den Startspielermarker. Du kannst entweder das Standard-Spiel oder das epische Spiel spielen.",
+      "noFurtherSetup": "Gib deinem Gegner kein weiteres Spielmaterial. Er wählt weder einen Start-Übersetzer noch eine Ressourcenkarte.",
+      "noSchemeCards": "Der Gegner benötigt weder Aktionskarten noch Plankarten - der Plankartenstapel und die Leiste für den Würfelsaldo werden von dieser Applikation verwaltet. Wenn du Hilfe zu einer Aktion des Gegners brauchst, tippe auf die Aktion, um die Regeln anzuzeigen."
+    },
+    "ruleChanges": {
+      "title": "Regeländerungen",
+      "neutralTranslators": "Alle <b>neutralen Übersetzer</b> gehören deinem Gegner. Es ist nicht nötig, Einfluss auf sie zu legen.",
+      "retireNeutralTranslators": "Wenn neutrale Übersetzer <b>in den Ruhestand versetzt</b> werden, lege sie auf einen Stapel neben dem Solotableau.",
+      "scrollCardIcons": "Der Gegner <b>ignoriert alle Symbole</b> auf Schriftrollenkarten.",
+      "influenceCard": {
+        "title": "<b>Einfluss auf Karten</b>: Wenn der Gegner Einfluss auf einer Karte hat, mit der du interagieren möchtest, musst du ihn wie gewohnt bezahlen - gib den Betrag in der Applikation auf dem aktuellen Bildschirm ein. Wenn der Gegner mit einer Karte interagieren möchte, auf der du Einfluss hast, hast du die Wahl:",
+        "letThem": "Lass ihn interagieren und erhalte 1 Silber aus dem allgemeinen Vorrat.",
+        "denyThem": "Verweigere es ihm. Du darfst 1 Silber bezahlen, damit er zur nächsten verfügbaren Schriftrollenkarte weitergeht. Du kannst das mehrmals tun, solange du es dir leisten kannst. Du kannst ihm die Aktion jedoch nie vollständig verweigern."
+      },
+      "caliphCards": "<b>Kalifkarten</b>: Wenn eine Kalifkarte gezogen wird, verwende die Schaltfläche <i>Kalifkarte</i>, um die Entscheidungen und Belohnungen deines Gegners abzuhandeln.",
+      "upgradedActionCards": "Wenn du eine <b>aufgewertete Aktionskarte</b> erhältst, lege die andere Aktionskarte aus derselben Spalte in die Schachtel zurück. Lege alle EP auf der abgelegten Aktionskarte in den allgemeinen Vorrat zurück. Auf diese Weise kannst du in einem Solospiel nie mehr als 3 aufgewertete Aktionskarten erhalten."
+    }
+  },
+  "turnPlayer": {
+    "title": "Spieler",
+    "execute": "Führe deinen Zug aus.",
+    "botSilver": "Silber, das du an den Gegner zahlst:"
+  },
+  "turnBot": {
+    "title": "Gegner",
+    "executed": "Ausgeführt",
+    "notPossible": "Nicht möglich"
+  },
+  "gameEnd": {
+    "title": "Spielende",
+    "botCards": {
+      "title": "Schriftrollenkarten des Gegners",
+      "count": "Anzahl",
+      "cards": "Karten",
+      "vp": "SP",
+      "retiredTranslator": "Übersetzer im Ruhestand",
+      "retiredTranslatorBodyOfBooks": "Übersetzer im Ruhestand (ohne Seitenkarten)",
+      "translatedScrollCard": "Übersetzte Schriftrollen",
+      "researchMarker": "Forschungsmarker",
+      "employedNeutralTranslator": "Eingestellte neutrale Übersetzer",
+      "influence": "Gesamter Einfluss in allen Gilden"
+    },
+    "scoring": {
+      "title": "Siegpunkte",
+      "diceSum": "SP Würfelsaldo",
+      "retiredTranslators": "SP Übersetzer im Ruhestand",
+      "retiredTranslatorsBodyOfBooks": "SP Übersetzer im Ruhestand und Seitenkarten",
+      "guildMajorities": "SP Gildenmehrheiten",
+      "caliphCards": "SP Kalifkarten",
+      "researchMarkers": "SP Forschungsmarker",
+      "scrollCards": "SP Schriftrollenkarten",
+      "rowBonusTiles": "SP Reihen-Bonusplättchen",
+      "totalVP": "Gesamt SP"
+    }
+  },
+  "sideBar": {
+    "turn": "Zug {turn}"
+  },
+  "difficultyLevel": {
+    "1": "Stufe 1 - Lehrling",
+    "2": "Stufe 2 - Schreiber",
+    "3": "Stufe 3 - Lehrer",
+    "4": "Stufe 4 - Gelehrter"
+  },
+  "language": {
+    "chinese": "Chinesisch",
+    "sanskrit": "Sanskrit",
+    "greek": "Griechisch",
+    "hebrew": "Hebräisch",
+    "persian": "Persisch",
+    "syriac": "Syrisch"
+  },
+  "rules": {
+    "action": {
+      "general": {
+        "requireEmployedTranslators": "Die Aktion kann nur ausgeführt werden, wenn es mindestens {count} eingestellte Übersetzer gibt.",
+        "requireScrollCardsHouseOfWisdom": "Die Aktion kann nur ausgeführt werden, wenn mindestens {count} Schriftrollenkarten im Haus der Weisheit liegen.",
+        "influence1AnyBonus": "Der Gegner legt Einfluss in eine Gilde. Er konzentriert sich auf eine Gilde, in der kein Spieler Einfluss hat. Gibt es mehrere Möglichkeiten, wählt er davon eine Gilde, in der er selbst keinen Einfluss hat. Gibt es immer noch mehrere Möglichkeiten, entscheidet sein Farbschwerpunkt.",
+        "influenceBonus": "Der Gegner legt den angegebenen Einfluss in eine Gilde.",
+        "silverBonus": "Der Gegner bewegt den Marker auf der Ressourcenleiste um die angegebene Anzahl Schritte <i>(wird von der Applikation verwaltet)</i>.",
+        "pageCard": "Der Gegner erhält eine Seitenkarte. Wähle von der Spielbrett-Erweiterung die Seitenkarte mit den meisten SP, die mit einem seiner Forschungsmarker markiert ist. Bei Gleichstand nimm die oberste und dann die äußere linke Seitenkarte. Lege den Forschungsmarker darunter ab.",
+        "diceSumAdd": "Der Gegner erhöht seinen Würfelsaldo um 1 <i>(wird von der Applikation verwaltet)</i>.",
+        "diceSumSubtract": "Der Gegner verringert seinen Würfelsaldo um 1 <i>(wird von der Applikation verwaltet)</i>."
+      },
+      "influenceCard": {
+        "title": "Karte beeinflussen",
+        "houseOfWisdomScrolls": "Der Gegner beeinflusst eine Schriftrollenkarte. Er konzentriert sich zuerst auf das Haus der Weisheit:",
+        "mapScrolls": "Liegt auf allen Schriftrollenkarten im Haus der Weisheit bereits Einfluss, konzentriert er sich auf die Landkarte:"
+      },
+      "translate": {
+        "title": "Übersetzen",
+        "translate": "Der Gegner übersetzt eine Schriftrollenkarte aus dem Haus der Weisheit:",
+        "languageFocus": "Nutze seinen Sprachschwerpunkt, um eine Schriftrollenkarte auszuwählen.",
+        "lowestRow": "Gibt es mehrere Möglichkeiten, wählt er davon die Schriftrollenkarte in der untersten Reihe im Haus der Weisheit.",
+        "guildFocus": "Gibt es immer noch mehrere Möglichkeiten, entscheidet sein Farbschwerpunkt.",
+        "placeCard": "Lege die übersetzte Schriftrollenkarte verdeckt oberhalb der entsprechenden Sprache auf dem Solotableau ab. Lege dann bis zu so viel Gold aus dem allgemeinen Vorrat auf Übersetzer, wie das Goldsymbol unter der Sprache auf dem Solotableau angibt.",
+        "placeGold": {
+          "title": "Er versucht, die geforderte Menge Gold zu legen, legt dabei während derselben Übersetzen-Aktion aber nie mehr als 1 Gold auf einen einzelnen Übersetzer. Befolge beim Legen des Goldes diese Schritte:",
+          "neutralTranslatorsLanguage": "Lege es auf neutrale Übersetzer, die die Sprache der Schriftrollenkarte sprechen, von rechts nach links entlang des Spielbretts.",
+          "translatorsLanguage": "Lege es auf deine Übersetzer, die die Sprache der Schriftrollenkarte sprechen, von links nach rechts entlang des Spielbretts. Du erhältst jeweils 1 Silber.",
+          "neutralTranslators": "Lege es auf neutrale Übersetzer, die die Sprache der Schriftrollenkarte nicht sprechen, von rechts nach links entlang des Spielbretts.",
+          "translators": "Lege es auf deine Übersetzer, die die Sprache der Schriftrollenkarte nicht sprechen, von links nach rechts entlang des Spielbretts. Du erhältst jeweils 1 Silber."
+        }
+      },
+      "travel": {
+        "title": "Liefern",
+        "deliverScroll": "Der Gegner liefert eine Schriftrollenkarte von der Landkarte:",
+        "languageFocus": "Nutze seinen Sprachschwerpunkt, im Uhrzeigersinn um die Landkarte, beginnend beim neutralen Marker.",
+        "neutralMarkRelation": "Er bewegt den neutralen Marker zwar nicht, verhält sich aber so, als hätte er ihn bewegt, genau wie du deinen Spielermarker bewegst. Deshalb wählt er die Schriftrollenkarte neben dem neutralen Marker nur, wenn er die Landkarte einmal vollständig umrundet.",
+        "placeCard": "Er versucht, die gewählte Schriftrollenkarte beim Liefern in die oberste verfügbare Reihe im Haus der Weisheit zu legen. Gibt es mehrere Möglichkeiten, entscheidet sein Farbschwerpunkt.",
+        "influenceTwo": "Nach dem Liefern erhält er <b>genau 2 Einfluss</b> in der Gilde, in die er geliefert hat (unabhängig von der Reihe, in die er geliefert hat).",
+        "influenceDependingOnRow": "Nach dem Liefern erhält er entweder <b>1 oder 2 Einfluss</b> in der Gilde, in die er geliefert hat (abhängig von der Reihe, in die er geliefert hat)."
+      },
+      "translatorEmploy": {
+        "title": "Übersetzer einstellen",
+        "chooseTranslator": "Nutze seinen Übersetzerschwerpunkt, um einen Übersetzer einzustellen. Er versucht dabei, doppelte Übersetzer in allen Räumen zu vermeiden (unabhängig davon, wem sie gehören). Sind bereits alle 6 Übersetzer eingestellt, stellt er den Übersetzer gemäß seinem ursprünglichen Schwerpunkt ein, obwohl dieser doppelt ist.",
+        "chooseRoom": "Er legt den Übersetzer in den äußeren rechten verfügbaren Raum, dessen Silberkosten seinem Zielwert entsprechen.",
+        "neutralTranslators": "Da deinem Gegner alle neutralen Übersetzer gehören, muss kein Einfluss auf sie gelegt werden. Er ignoriert alle Kosten und Sofort-Effekte der Räume."
+      },
+      "translatorPlaceGold": {
+        "title": "Gold auf Übersetzer legen",
+        "instruction": "Der Gegner legt 1 Gold auf den äußeren linken neutralen Übersetzer."
+      },
+      "translatorRetire": {
+        "title": "Übersetzer in den Ruhestand versetzen",
+        "instruction": "Der Gegner versetzt den abgebildeten Übersetzer aus dem oberen Bereich des Spielbretts in den Ruhestand.",
+        "highestVP": "Der Gegner versetzt den Übersetzer mit den meisten SP aus dem oberen Bereich des Spielbretts in den Ruhestand. Bei Gleichstand wähle davon den äußeren linken Übersetzer."
+      },
+      "influence": {
+        "title": "Einfluss"
+      },
+      "silver": {
+        "title": "Silber"
+      },
+      "restBottomCard": {
+        "title": "Unterste Karte ziehen",
+        "instruction": "Decke die unterste Karte vom Nachziehstapel der Schriftrollenkarten auf und handle sie genauso ab, wie wenn du dich ausruhst."
+      }
+    },
+    "caliphCard": {
+      "title": "Kalifkarte",
+      "guildControl": "Wenn dein Gegner eine Gilde kontrolliert und eine Option auf einer Kalifkarte wählen muss, markiere die gewählte Option (die roten Zahlen zeigen seine Vorliebe):",
+      "consolation": "Prüfe, ob dein Gegner einen Trostpreis erhält:",
+      "apply": "Anwenden",
+      "remove": "Entfernen"
+    }
+  },
+  "notfound": {
+    "title": "Nicht Gefunden"
+  },
+  "action": {
+    "playGame": "Spielen",
+    "startGame": "Spiel starten",
+    "next": "Weiter",
+    "nextRound": "Nächste Runde",
+    "abortGame": "Spiel abbrechen",
+    "abortGameConfirm": "Das aktuelle Spiel wird abgebrochen - bist du sicher?",
+    "endGame": "Spiel beenden",
+    "endGameConfirm": "Dieses Spiel wird beendet - bist du sicher?",
+    "endGameGoToScoringConfirm": "Dieses Spiel beenden und zur Wertung gehen?",
+    "cancel": "Abbrechen",
+    "backToHome": "Zurück zum Anfang",
+    "back": "Zurück",
+    "close": "Schließen",
+    "ok": "OK"
+  },
+  "footer": {
+    "credits": "Credits"
+  },
+  "serviceWorkerUpdatedRefresh": {
+    "title": "Applikation neu laden",
+    "notice": "Die Applikation wurde aktualisiert - möchtest du die Seite neu laden um die neueste Version zu nutzen?"
+  }
+}
